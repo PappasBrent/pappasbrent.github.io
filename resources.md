@@ -35,6 +35,14 @@ title: Resources
   perfect, but still very strong, especially considering that at the time
   Coimbre gave it he was only 23 years old and half-drunk.
 
+- [Hints for Computer System
+  Design](https://web.stanford.edu/class/archive/cs/cs240/cs240.1136/readings/lampson-hints.pdf):
+  Save yourself some time and only read Figure 1 (on page 2 of then linked
+  PDF), since this contains all the hints in one place. If you see a hint you
+  want to learn more about, read its relevant section in the paper. Be prepared
+  for jargon and self-indulgence: Lampson interpolates this paper with many
+  literary quotes which, while fun to read, are also somewhat distracting.
+
 ## Writing
 
 - [Style: Lessons in Clarity and
