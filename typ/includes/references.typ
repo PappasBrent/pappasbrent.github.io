@@ -1,6 +1,6 @@
 #box[*Paul Gazzillo*. Associate Professor. University of Central Florida. #link("mailto:paul.gazzillo@ucf.edu"). 407-823-5239. PhD supervisor.]
 
-#box[*Kevin Moran*. Assistant Professor. University of Central Florida. #link("mailto:kpmoran@ucf.edu"). 407-823-5239. Research collaborator and mentor.]
+#box[*Kevin Moran*. Assistant Professor. University of Central Florida. #link("mailto:kpmoran@ucf.edu"). 407-823-3219. Research collaborator and mentor.]
 
 #box[*Elaine Weyuker*. University Distinguished Professor. University of Central Florida. Email available upon request. 407-823-3957. Research collaborator and mentor.]
 
